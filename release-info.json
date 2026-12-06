@@ -641,17 +641,19 @@
     "runtimePreparedInTarget": false,
     "realAccountAcceptance": "pending"
   },
-  "productName": "Auto Love Finder",
-  "subtitle": "对象、搭子、同好、学长学姐——你定目标，AI 找人开聊。",
+  "productName": "抖音社交代理",
+  "subtitle": "招目标用户 Agent · 聊天 Agent",
   "brandingChange": {
+    "date": "2026-12-06",
     "displayOnly": true,
     "dataDirectoryChanged": false,
     "oldLauncherRetained": false,
-    "newLauncher": "启动Auto Love Finder.cmd",
-    "isolatedUiPassed": true,
+    "newLauncher": "启动抖音社交代理.cmd",
     "singleLauncher": true,
-    "displayName": "Auto Love Finder"
+    "displayName": "抖音社交代理",
+    "isolatedUiPassed": false,
+    "validation": "node-and-powershell-syntax-passed; exact-display-substitutions-verified"
   },
-  "chineseName": "全自动找对象流水线",
-  "repository": "https://github.com/sgyf-scut/Auto-Love-Finder"
+  "chineseName": "抖音社交代理",
+  "repository": "https://github.com/sgyf-hg/Douyin-Social-Agent"
 }

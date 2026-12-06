@@ -1,7 +1,7 @@
 {
   "name": "douyin-reply-assistant",
   "version": "1.1.0",
-  "description": "Auto Love Finder｜全自动找对象流水线。对象、搭子、同好、学长学姐——你定目标，AI 找人开聊。",
+  "description": "抖音社交代理｜招目标用户 Agent · 聊天 Agent。按目标寻找、筛选候选用户，结合个人资料与聊天记忆持续交流。",
   "main": "electron/main.cjs",
   "scripts": {
     "test": "node --test tests/*.test.cjs",
@@ -9,5 +9,5 @@
   },
   "type": "module",
   "dependencies": {},
-  "productName": "Auto Love Finder"
+  "productName": "抖音社交代理"
 }

@@ -2,7 +2,7 @@
   "name": "douyin-social-assistant",
   "version": "0.1.0-preview.1",
   "private": true,
-  "description": "Auto Love Finder｜全自动找对象流水线。对象、搭子、同好、学长学姐——你定目标，AI 找人开聊。",
+  "description": "抖音社交代理｜招目标用户 Agent · 聊天 Agent。按目标寻找、筛选候选用户，结合个人资料与聊天记忆持续交流。",
   "license": "UNLICENSED",
   "engines": {
     "node": ">=22"
@@ -11,5 +11,5 @@
     "start": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/start.ps1",
     "test": "node scripts/run-tests.cjs"
   },
-  "productName": "Auto Love Finder"
+  "productName": "抖音社交代理"
 }
